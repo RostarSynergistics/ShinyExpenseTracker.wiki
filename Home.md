@@ -7,3 +7,4 @@ This wiki is for tracking many many things. Most of these things are probably im
 
 ## Contributors
 - Tristan Meleshko
+- Sarah Morris
