@@ -10,7 +10,7 @@ This wiki is for tracking many many things. Most of these things are probably im
 - Adam Ford
 
 ## Use Cases
-* [All Use Cases](https://github.com/RostarSynergistics/ShinyExpenseTracker/issues)
+* [All Use Cases](https://github.com/RostarSynergistics/ShinyExpenseTracker/labels/use-case)
 * [[Use Cases by Category]]
 
 ## Meeting Notes
