@@ -69,7 +69,18 @@ is part of the Claim Summary Screen.
 Displays a list of tags that can be attached to a claim. Allows the user to
 add, edit, or delete a tag in this list.
 
-
+# Resources
+Below is a list of useful informational references or links to related or competitive products.
+* iSpending - Expense Tracker https://itunes.apple.com/ca/app/ispending-expense-tracker/id484100875?mt=8
+* Cashbook - Expense Tracker https://play.google.com/store/apps/details?id=com.softmimo.android.dailyexpensetracker
+* BizXpenseTracker https://itunes.apple.com/us/app/id353431586?mt=8
+* Concur-Mobile https://www.concur.com/en-us/app-center/listing/nADMZkPEqmh7lxe7AxNUjEZE/Concur-Mobile
+* Expensify - https://itunes.apple.com/us/app/expensify-expense-reports/id471713959?mt=8
+* Shoeboxed - https://itunes.apple.com/us/app/shoeboxed-track-receipts-expenses/id322143854?mt=8
+* Smart Receipts - https://play.google.com/store/apps/details?id=wb.receipts
+* Trippeo - https://www.trippeo.com/
+* Hello Expense - https://play.google.com/store/apps/details?id=com.helloexpense
+* MoneyWise - https://play.google.com/store/apps/details?id=com.handynorth.moneywise_free
 
 
 
