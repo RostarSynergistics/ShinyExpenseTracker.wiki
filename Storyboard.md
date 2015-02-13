@@ -1,1 +1,1 @@
-[[[storyboard.png]]]([[storyboard.png]])
+[[storyboard.png]]
