@@ -10,7 +10,8 @@ This wiki is for tracking many many things. Most of these things are probably im
 - Adam Ford
 
 ## Use Cases
-All the Use Cases are now done and added to the Issue Tracker. They can be found by clicking [**HERE**](https://github.com/RostarSynergistics/ShinyExpenseTracker/issues)
+* [All Use Cases](https://github.com/RostarSynergistics/ShinyExpenseTracker/issues)
+* [[Use Cases by Category]]
 
 ## Meeting Notes
 * [[02-10-2015-Meeting]]
