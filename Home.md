@@ -17,5 +17,8 @@ This wiki is for tracking many many things. Most of these things are probably im
 * [All Use Cases](https://github.com/RostarSynergistics/ShinyExpenseTracker/labels/use-case)
 * [[Use Cases by Category]]
 
+## Documentation
+* [[Class Diagram]]
+
 ## Meeting Notes
 * [[02-10-2015-Meeting]]
