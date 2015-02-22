@@ -19,8 +19,8 @@ prompt the user if they wish to delete the claim.
 
 [[media/MenuSettings.png]]
 
-  * Sort by... - Allows the user to sort the claims list
-  * Filter by... - Allows the user to filter claims by tag, status, or date
+  * Sort by... - Allows the user to sort the claims list.
+  * Filter by... - Allows the user to filter claims by tag. See Tag Management.
   * Manage Tags - Allows the user to manage existing tags.
 
 # Claim Screen
