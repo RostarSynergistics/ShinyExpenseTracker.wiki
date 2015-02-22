@@ -16,6 +16,9 @@ prompt the user if they wish to delete the claim.
 
 * Pressing the (+) button creates a new claim.
 * Pressing the settings menu button (top-right) displays a menu:
+
+[[media/MenuSettings.png]]
+
   * Sort by... - Allows the user to sort the claims list
   * Filter by... - Allows the user to filter claims by tag, status, or date
   * Manage Tags - Allows the user to manage existing tags.
