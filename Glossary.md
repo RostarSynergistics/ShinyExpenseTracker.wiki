@@ -52,16 +52,16 @@ for new claims and existing claims.
 A tabbed screen containing the Summary Screen, Expense-List Screen, and the 
 Destination-List Screen. By default, this screen displays the Summary Screen.
 
-## Summary Screen
+### Summary Screen
 Displays a summary of a claim, including its status, start and end date, total
 expense values (grouped by currency), tags. This screen is part of the Claim
 Summary Screen.
 
-## Expense-List Screen
+### Expense-List Screen
 Displays a list of all expenses associated with a given claim. This screen
 is part of the Claim Summary Screen.
 
-## Destination-List Screen
+### Destination-List Screen
 Displays a list of all destinations associated with a given claim. This screen
 is part of the Claim Summary Screen.
 
