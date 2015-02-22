@@ -5,7 +5,7 @@
 ## Planning
 * [[Mockup]]
 * [[Storyboard]]
-* [[Class Diagram]]
+* [[UML Class Diagram|Class Diagram]]
 
 ## Use Cases
 * [[User Stories]]
@@ -20,8 +20,8 @@
 * [Expense Claims / Offline](https://github.com/RostarSynergistics/ShinyExpenseTracker/labels/offline)
 
 ## TA Feedback
-* [[TA Feedback   Project Part 2]]
-* [[TA Feedback February 11]]
+* [[Feb 19, 2015 - Project Part 2|TA Feedback   Project Part 2]]
+* [[Feb 11, 2015|TA Feedback February 11]]
 
 ## Team Meetings
-* [[02 10 2015 Meeting]]
+* [[Feb 10, 2015|02 10 2015 Meeting]]
