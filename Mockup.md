@@ -19,8 +19,8 @@ prompt the user if they wish to delete the claim.
 
 [[media/MenuSettings.png]]
 
-  * Sort by... - Allows the user to sort the claims list
-  * Filter by... - Allows the user to filter claims by tag, status, or date
+  * Sort by... - Allows the user to sort the claims list.
+  * Filter by... - Allows the user to filter claims by tag. See Tag Management.
   * Manage Tags - Allows the user to manage existing tags.
 
 # Claim Screen
@@ -92,7 +92,7 @@ This screen allows the user to edit a new or existing claim.
 any changes made in the claim with a prompt.
 
 # Tag Management
-This screen allows the user to add, delete or edit tags associated with
+This screen allows the user to add, delete, and select tags associated with
 expense items.
 
 [[media/EditTags.png]]
