@@ -24,4 +24,5 @@
 * [[Feb 11, 2015|TA Feedback February 11]]
 
 ## Team Meetings
+* [[Feb 24, 2015|02 24 2015 Meeting]]
 * [[Feb 10, 2015|02 10 2015 Meeting]]
