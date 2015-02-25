@@ -9,6 +9,9 @@ This wiki is for tracking many many things. Most of these things are probably im
 - Oleg Oleynikov
 - Adam Ford
 
+## Process Information
+* Collaboration model: [Shared Repository](https://help.github.com/articles/using-pull-requests/)
+
 ## TA Feedback
 * [[Feb 19, 2015 - Project Part 2|TA Feedback   Project Part 2]]
 * [[Feb 11, 2015|TA Feedback February 11]]
