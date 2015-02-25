@@ -11,6 +11,7 @@ This wiki is for tracking many many things. Most of these things are probably im
 
 ## Process Information
 * Collaboration model: [Shared Repository](https://help.github.com/articles/using-pull-requests/)
+* [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
 
 ## TA Feedback
 * [[Feb 19, 2015 - Project Part 2|TA Feedback   Project Part 2]]
