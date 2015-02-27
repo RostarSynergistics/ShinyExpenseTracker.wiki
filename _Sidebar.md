@@ -2,6 +2,9 @@
 * [[Home]]
 * [[Glossary]]
 
+## Information
+* [[GitHub Things]]
+
 ## Planning
 * [[Mockup]]
 * [[Storyboard]]
