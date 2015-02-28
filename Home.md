@@ -14,6 +14,7 @@ This wiki is for tracking many many things. Most of these things are probably im
 * [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
 * Collaboration model: [Shared Repository](https://help.github.com/articles/using-pull-requests/)
 * **Prefix your feature branches with the issue number**
+* [[Coding Conventions]]
 
 ## TA Feedback
 * [[Feb 26, 2015 - Project Part 3|TA-Feedback---Project-Part-3]]
