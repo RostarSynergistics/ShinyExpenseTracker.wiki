@@ -4,6 +4,7 @@
 
 ## Information
 * [[GitHub Things]]
+* [[Coding Conventions]]
 
 ## Planning
 * [[Mockup]]
