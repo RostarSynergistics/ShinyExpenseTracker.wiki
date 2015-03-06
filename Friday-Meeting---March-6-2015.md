@@ -16,4 +16,4 @@
 * Repository functionality will be put into the expenseClaimcontroller
 * Tag controller will be made a singleton 
 * UML edited on the editUML branch 
- 
+* For right now worry about the functionality and not the aesthetics 
