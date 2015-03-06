@@ -11,3 +11,9 @@
   * How do we pass these around in the program?
   * Which class is responsible for saving the object?
 * Conventions
+
+## Meeting conclusions
+* Repository functionality will be put into the controller
+* Tag controller will be made a singleton 
+* UML edited on the editUML branch 
+ 
