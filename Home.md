@@ -32,6 +32,6 @@ This wiki is for tracking many many things. Most of these things are probably im
 * [[UML Class Diagram|Class Diagram]]
 
 ## Meeting Notes
-* [[March 3, 2015|March-3,-2015]]
+* [[Mar 3, 2015|March-3,-2015]]
 * [[Feb 24, 2015|02 24 2015 Meeting]]
 * [[Feb 10, 2015|02-10-2015-Meeting]]
