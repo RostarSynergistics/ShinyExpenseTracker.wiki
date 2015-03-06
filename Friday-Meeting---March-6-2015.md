@@ -13,7 +13,7 @@
 * Conventions
 
 ## Meeting conclusions
-* Repository functionality will be put into the controller
+* Repository functionality will be put into the expenseClaimcontroller
 * Tag controller will be made a singleton 
 * UML edited on the editUML branch 
  
