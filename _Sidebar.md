@@ -30,7 +30,7 @@
 * [[Feb 11, 2015|TA Feedback February 11]]
 
 ## Team Meetings
-* [[March 6, 2015|Friday-Meeting---March-6-2015]]
+* [[Mar 6, 2015|Friday-Meeting---March-6-2015]]
 * [[Mar 3, 2015|March-3,-2015]]
 * [[Feb 24, 2015|02 24 2015 Meeting]]
 * [[Feb 10, 2015|02 10 2015 Meeting]]
