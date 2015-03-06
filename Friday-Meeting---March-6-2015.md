@@ -5,3 +5,6 @@
   * How are we doing edits to the UML?
 * Meeting Agendas
   * Wiki pages for meeting topics (like this page)
+* Tag issues
+  * Where do we store all our tags?
+  
