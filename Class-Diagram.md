@@ -5,7 +5,7 @@ If you are making changes to the .dia file, make sure it's saving as an **uncomp
 
 ## Newest version
 (https://github.com/RostarSynergistics/ShinyExpenseTracker/blob/master/media/uml/UML.png)
-
+![Class Diagram]
 (https://raw.githubusercontent.com/RostarSynergistics/ShinyExpenseTracker/master/media/uml/UML.png)
 
 
