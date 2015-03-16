@@ -6,6 +6,8 @@ If you are making changes to the .dia file, make sure it's saving as an **uncomp
 ## Newest version
 (https://github.com/RostarSynergistics/ShinyExpenseTracker/blob/master/media/uml/UML.png)
 
+(https://raw.githubusercontent.com/RostarSynergistics/ShinyExpenseTracker/master/media/uml/UML.png)
+
 
 ## Current Version
 This diagram is the SVG from Project Part 3. See [/media/uml/UML.dia](https://github.com/RostarSynergistics/ShinyExpenseTracker/blob/master/media/uml/ClassUML.dia) for the in-progress version.
