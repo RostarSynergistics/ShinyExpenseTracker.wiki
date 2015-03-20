@@ -1,3 +1,5 @@
+**Reminder: Project Part 4 due March 23, 2015**
+
 ## List of things to discuss
 - Discuss Handling approvers/claimants
 - Fix lab machine problems
@@ -8,4 +10,15 @@
 - Original deadlines for TODO was to be due for the next Tuesday Meeting
 - No slacking!
 
-# 
+## Approvers and Claimants
+- Approvers and Claimants have different interfaces
+- User accounts are excessive
+- Users can be both Approvers/Claimants
+  - Cannot approve own claims
+- User IDs, no passwords. Something unique that tells which user you are.
+- Claimants not given the option to approve
+- Approvers cannot create claims.
+- Elastic Search users table
+
+## Elastic Search
+- 
