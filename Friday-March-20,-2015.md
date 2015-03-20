@@ -1,4 +1,4 @@
-**Reminder: Project Part 4 due March 23, 2015**
+# Reminder: Project Part 4 due March 23, 2015
 
 ## Part 5 is due April 7
 - Must be code complete with documentation
