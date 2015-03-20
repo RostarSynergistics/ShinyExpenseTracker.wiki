@@ -24,5 +24,20 @@
 - Approvers cannot create claims.
 - Elastic Search users table
 
+## Built-in Help
+
+## Document non-trivial command
+- UML Sequence diagram
+- Embedded as images
+
+## JDeodorant
+
+## Plan for the next iteration (which does not exist)
+
+## Demo presentation
+
+## Bonus
+- Video demo
+
 ## Elastic Search
 - 
