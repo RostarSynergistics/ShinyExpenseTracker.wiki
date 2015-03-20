@@ -1,4 +1,4 @@
-## Reminder: Project Part 4 due March 23, 2015
+## _Reminder: Project Part 4 due March 23, 2015_
 
 # Meeting Notes 
 
