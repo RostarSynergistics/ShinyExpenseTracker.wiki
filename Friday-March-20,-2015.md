@@ -1,10 +1,14 @@
 **Reminder: Project Part 4 due March 23, 2015**
 
+## Part 5 is due April 7
+- Must be code complete with documentation
+
 ## List of things to discuss
 - Discuss Handling approvers/claimants
 - Fix lab machine problems
 - Elastic Search
 - Stricter internal deadlines
+- Requirement Cluster?
 
 ## Stricter Deadlines
 - Original deadlines for TODO was to be due for the next Tuesday Meeting
