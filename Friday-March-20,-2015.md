@@ -11,7 +11,7 @@
 - Fix lab machine problems
 - Elastic Search
 - Stricter internal deadlines
-- Requirement Cluster?
+- Requirement Cluster? (Not yet available)
 
 ## Stricter Deadlines
 - Original deadlines for TODO was to be due for the next Tuesday Meeting
