@@ -3,6 +3,7 @@
 # Meeting Notes 
 
 ## Part 5 is due April 7
+- Internal deadline: **We must be code complete by April 4**
 - Must be code complete with documentation
 
 ## List of things to discuss
