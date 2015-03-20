@@ -2,7 +2,7 @@
 
 # Meeting Notes 
 
-## Part 5 is due April 7
+## Part 5 is ~~due April 7~~ to be Code Complete by April 4
 - Internal deadline: **We must be code complete by April 4**
 - Must be code complete with documentation
 
