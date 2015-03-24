@@ -17,7 +17,7 @@ This wiki is for tracking many many things. Most of these things are probably im
 * [[Coding Conventions]]
 
 ## TA Feedback
-* ***New!*** - [[Mar 24, 2015|TA-Feedback---Project-Part-4]]
+* ***New!*** - [[Mar 24, 2015 - Project Part 4|TA-Feedback---Project-Part-4]]
 * [[Mar 3, 2015|TA-Feedback-Mar-3]]
 * [[Feb 26, 2015 - Project Part 3|TA-Feedback---Project-Part-3]]
 * [[Feb 19, 2015 - Project Part 2|TA Feedback   Project Part 2]]
@@ -33,7 +33,7 @@ This wiki is for tracking many many things. Most of these things are probably im
 * [[UML Class Diagram|Class Diagram]]
 
 ## Meeting Notes
-* [[Mar 20, 2015 - Project Part 4|Friday March 20, 2015]]
+* [[Mar 20, 2015|Friday March 20, 2015]]
 * [[Mar 17, 2015|Mar 17, 2015]]
 * [[Mar 13, 2015|Mar 13, 2015]]
 * [[Mar 10, 2015|Mar 10, 2015]]
