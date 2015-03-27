@@ -12,7 +12,7 @@ To Do
 - Whatever's needed/decided after this meeting
 
 Blockers
--None
+- None
 
 ## Adam
 Did
