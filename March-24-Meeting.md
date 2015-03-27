@@ -7,8 +7,10 @@ Did:
 - no more time traveling claims
 - Removed miscelaneous ui issues (double tapping date picker)
 - Congratulated Tristan for fixing the thing (after he walked over and bragged for several minutes)
+
 To Do
 - Whatever's needed/decided after this meeting
+
 Blockers
 -None
 
@@ -17,9 +19,11 @@ Did
 - persistence things with expense items
 - tests proved that code was working fine, but was never ever called.
 - Was never actually calling add or remove expense item list things
+
 To do
 - write tests that fail and fix them
 - FIX THIS THING :D
+
 Blockers:
 - none
 
@@ -28,9 +32,11 @@ Did
 - Almost finished marking part 4
 - gathered information, but haven't put in grade or emailed
   - general reaction good
+
 To Do
 - Post grades later (after marking others)
 - Talk about feedback
+
 Blockers
 - None
 
@@ -38,25 +44,31 @@ Blockers
 Did
 - Removed all unused "Setting" menu items
 - Pulled Ramish's pull request
+
 To Do
 - What needs to be done
+
 Blockers
 - None
 
 ## Oleg
 Did
 - Updated all of receipt issues
+
 To Do
 - What gets decided later
+
 Blockers
 - None
 
 ## Tristan
 Did
 - Fixed the library issues on the lab machines
+
 To Do
 - Finish writing that thing for the expense list view details that were missing in the list view
 - You know, that thing.
+
 Blockers
 - No blockers
 
@@ -64,8 +76,10 @@ Blockers
 ## Rajan
 Did
 - Nothing
+
 To Do
 - Connect tags to claims
+
 Blockers
 - None
 
@@ -120,7 +134,6 @@ Approval
 
 Geolocation Stuff
 - Let elastic search do it
-- I'm getting lazy at typing es
 
 # Next Tuesday
 **Gang of 4**
