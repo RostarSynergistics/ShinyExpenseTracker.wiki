@@ -27,7 +27,7 @@ Will Do
 Blockers
 - None
 
-## Sarah
+### Sarah
 Did
 - Working on approval stuff
   - yay can submit a claim
@@ -41,7 +41,7 @@ Blockers
 - HOW ARE WE GONNA DO THAT (different types of users)??
   - Two buttons on login screen (who reeeaallly cares)
 
-## Tristan
+### Tristan
 Did
 - Fixed a crashing issue
 
@@ -53,7 +53,7 @@ Will Do
 Blockers
 - Can't figure out where to put the dang bitmaps
 
-## Oleg
+### Oleg
 Did
 - Created use cases for new user stories
 
@@ -63,7 +63,7 @@ Will Do
 Blockers
 - None
 
-## Ramish
+### Ramish
 Did
 - "Laying foundation" for elastic search
   - Elastic search lab stuff
@@ -76,7 +76,7 @@ Will Do
 Blockers
 - How things are displayed - Discuss with Adam and possibly Alex if he asks nice
 
-## Alex
+### Alex
 Did
 - Feedback <3
 
@@ -103,4 +103,29 @@ Blockers
 
 **No Skittles**
 
-## 
+## Feedback
+* Don't spend all your time on code
+
+## TagList vs TagController
+- Can add tags just fine but editing tags doesn't update globally
+  - Alex gave up already
+- Eclipse can do searching things for you
+
+## Geolocation Stuff in ES
+- Can search, order things by distance. It runs on magic
+
+
+## Requirements
+- Go through user stories again
+- Make Demo Video --> +1000 marks!!!!!
+
+- Alex rules with an iron fist
+  - Do not upset him, he can lower your mark!
+
+- Keep expectations low, standards high
+  - underpromise, overdeliver
+  - "I make no guarantees about the quality of the project"
+  - Give up on your dreams
+
+
+
