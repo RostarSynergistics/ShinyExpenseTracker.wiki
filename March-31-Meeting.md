@@ -1,4 +1,4 @@
-## Last Standup ??? :cry: ##
+## Last Standup ??? :cry:
 
 ### Rajan 
 Did
@@ -88,3 +88,19 @@ Will Do
 Blockers
 - None
 
+## Presentation
+- In front of like 20 people
+- 6 vs 20. Who will win? (we are conquerers)
+- Don't have to "talk" talk
+- May need to say one thing
+  - Everyone to speak about equal amounts (especially Ramish)
+  - Alex gives the grade
+    - Chooses to be flexible.
+    - Part of the rubric.
+  - Other TAs + Abram will be here judging you harshly
+- There may be donuts (doughnaughts)
+  - We all want these
+
+**No Skittles**
+
+## 
