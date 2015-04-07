@@ -1,0 +1,1 @@
+Sequence diagram for a claimant adding a new claim to the system
