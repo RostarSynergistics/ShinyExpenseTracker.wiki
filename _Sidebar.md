@@ -5,6 +5,7 @@
 ## Information
 * [[GitHub Things]]
 * [[Coding Conventions]]
+* [[Refactoring Information|Project-Part-5:-Refactoring]]
 
 ## Planning
 * [[Mockup]]
