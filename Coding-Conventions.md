@@ -4,5 +4,5 @@
 * Refer to the [[Glossary]], [[Storyboard]], and [[UML Class Diagram|Class Diagram]] for class names and general naming if possible 
   * Update these if need be.
 * The XML layout filenames (for activities) should be prefixed with `activity_` 
-* `**ID**` not `Id`
+* **`ID`** not `Id`
   * lowercase: `id`
