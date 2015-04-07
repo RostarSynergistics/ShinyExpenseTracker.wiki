@@ -11,6 +11,7 @@
 * [[Mockup]]
 * [[Storyboard]]
 * [[UML Class Diagram|Class Diagram]]
+* [[UML Sequence Diagram|UML Sequence Diagram]]
 
 ## Use Cases
 * [[User Stories]]
