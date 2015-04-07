@@ -2,7 +2,7 @@
 ## Claim
 A collection of expenses.
 Records the user's name, starting date of travel, ending date of travel,
-destinations. Destinations may have a geolocation associated with them Cannot be edited after it has been **submitted** or **approved**.
+destinations. Destinations may have a geolocation associated with them. Claims cannot be edited after it has been **submitted** or **approved**.
 May have tags attached to aid searching.
 
 ## Expense
