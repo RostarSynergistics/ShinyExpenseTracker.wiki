@@ -31,6 +31,7 @@ This wiki is for tracking many many things. Most of these things are probably im
 * [[UI Mockup|Mockup]]
 * [[Storyboard]]
 * [[UML Class Diagram|Class Diagram]]
+* [[UML Sequence Diagram|UML Sequence Diagram]]
 
 ## Citations
 
